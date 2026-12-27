@@ -1,6 +1,29 @@
-# Zelvune
+<div align="center">
+  <img src="assets/zelvune-logo.png" alt="Zelvune" width="112" />
+  <h1>Zelvune</h1>
+  <p>Pemutar musik modern untuk <strong>Android</strong> dengan katalog live YouTube Music, lirik tersinkron &amp; terjemahan, unduhan audio offline, mode video &amp; latar belakang, serta pembaruan langsung di dalam aplikasi.</p>
+  <p>
+    <a href="https://github.com/javieradunadinata/Zelvune-Releases/releases/latest/download/Zelvune-latest.apk">
+      <img src="assets/download-android-apk.svg" alt="STABLE RELEASE - Android APK" width="320" />
+    </a>
+  </p>
+</div>
 
-Pemutar musik modern untuk **Android** dengan katalog live YouTube Music, lirik tersinkron & terjemahan, unduhan audio offline, mode video & latar belakang, serta pembaruan langsung di dalam aplikasi.
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="assets/screen-welcome.png" alt="Halaman Masuk Zelvune" width="190" />
+  <img src="assets/screen-home.png" alt="Beranda Zelvune" width="190" />
+  <img src="assets/screen-search.png" alt="Jelajahi & Pencarian" width="190" />
+  <img src="assets/screen-player.png" alt="Pemutar Musik & Lirik" width="190" />
+</p>
+<p align="center">
+  <img src="assets/screen-artist.png" alt="Halaman Artis" width="190" />
+  <img src="assets/screen-library.png" alt="Koleksi Kamu" width="190" />
+  <img src="assets/screen-stats.png" alt="Statistik Mendengarkan" width="190" />
+</p>
 
 ---
 
