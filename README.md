@@ -31,7 +31,17 @@ Android 7+ · Pembaruan standar langsung di dalam aplikasi.
 
 ---
 
+## Keamanan & Integritas File
+
+- Unduh **hanya** dari halaman rilis resmi repository ini.
+- Setiap file APK rilis disertai checksum **`SHA-256`** yang diverifikasi otomatis oleh aplikasi sebelum pemasang Android dibuka.
+- Semua pembaruan resmi ditandatangani dengan kunci yang sama sehingga dapat langsung diinstal timpa tanpa kehilangan data.
+
+---
+
 ## Hak Cipta
+
+Repository ini khusus mendistribusikan rilis resmi APK Android Zelvune (**closed-source**).
 
 © 2026 **Javier Adinata** — All Rights Reserved.  
 Tidak diizinkan memodifikasi, mendistribusikan ulang, atau mempublikasikan ulang file APK ini tanpa izin tertulis dari pembuat.
