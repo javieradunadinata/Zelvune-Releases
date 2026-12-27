@@ -2,11 +2,6 @@
   <img src="assets/zelvune-logo.png" alt="Zelvune" width="112" />
   <h1>Zelvune</h1>
   <p>Pemutar musik modern untuk <strong>Android</strong> dengan katalog live YouTube Music, lirik tersinkron &amp; terjemahan, unduhan audio offline, mode video &amp; latar belakang, serta pembaruan langsung di dalam aplikasi.</p>
-  <p>
-    <a href="https://github.com/javieradunadinata/Zelvune-Releases/releases/latest/download/Zelvune-latest.apk">
-      <img src="assets/download-android-apk.svg" alt="STABLE RELEASE - Android APK" width="320" />
-    </a>
-  </p>
 </div>
 
 ---
