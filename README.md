@@ -25,7 +25,7 @@
 ## Features
 
 - **Live Music Catalog**: Explore home recommendations, mood categories, popular artists, latest albums, and fast search across songs, artists, albums, playlists, and videos.
-- **Synced & Translated Lyrics**: Follow real-time lyrics with multi-language translation directly inside the player—including downloaded tracks and video mode.
+- **Synced & Translated Lyrics**: Follow real-time lyrics with multi-language translation directly inside the player, including downloaded tracks and video mode.
 - **Video Mode & Background Playback**: Switch seamlessly between audio and video, and keep listening with the app minimized or screen locked.
 - **Offline Audio Downloads**: Save favorite tracks locally with audio quality options and clear storage management.
 - **Multi-Language Interface**: Choose from English (default), Indonesian, Korean, Portuguese, or Turkish right in Settings.
@@ -46,11 +46,21 @@ Android 7+ · Standard in-app updates.
   <img src="assets/download-android-apk.svg" alt="STABLE RELEASE - Android APK" width="320" />
 </a>
 
-- **[All Releases & Changelog](https://github.com/javieradunadinata/Zelvune-Releases/releases/latest)** — browse update history, file size, and release dates.
+- **[All Releases & Changelog](https://github.com/javieradunadinata/Zelvune-Releases/releases/latest)**: browse update history, file size, and release dates.
+
+---
+
+## Privacy & Security
+
+- **Guest Mode First**: You can browse, play music, and try offline downloads without signing in.
+- **Optional YouTube Music & Spotify Sign-In**: Signing in to YouTube Music (optional helper when networks trigger YouTube anti-bot checks on downloads) or Spotify (optional playlist sync) is completely optional. You can use backup accounts if you prefer.
+- **Official Pages Only**: Sign-in happens directly on the official Google/YouTube Music or Spotify page. Zelvune never reads, stores, or sends your passwords or cookies to any external server.
+- **Local Session Control**: Your sessions stay strictly on your device and can be cleared anytime from **Settings**.
+- **Verified Releases**: Official APKs and in-app updates are signed with a persistent keystore and verified using **SHA-256** checksums before installation.
 
 ---
 
 ## Copyright
 
-© 2026 **Javier Adinata** — All Rights Reserved.  
+© 2026 **Javier Adinata**. All Rights Reserved.  
 Modifying, redistributing, or republishing this APK file without written permission from the author is not permitted.
